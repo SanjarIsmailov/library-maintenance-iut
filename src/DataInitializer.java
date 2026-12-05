@@ -10,7 +10,7 @@ public class DataInitializer {
 
     public static void initialize() {
 
-        File database = new File("database.txt");
+        File database = new File("users.txt");
 
         if (database.exists() && database.length() > 0) {
             System.out.println("Database already contains data.");

@@ -9,7 +9,7 @@ import java.util.List;
 
 public class UserRepository {
 
-    private static final String FILE_NAME = "database.txt";
+    private static final String FILE_NAME = "users.txt";
 
     public void saveUser(User user) {
 
@@ -30,6 +30,31 @@ public class UserRepository {
 
         } catch (IOException e) {
             System.out.println("Error saving user: " + e.getMessage());
+        }
+    }
+
+    public void saveAll(List<User> users) {
+
+        try (BufferedWriter writer = new BufferedWriter(
+                new FileWriter(FILE_NAME))) {
+
+            for (User user : users) {
+
+                writer.write(
+                        user.getId() + "|" +
+                                user.getName() + "|" +
+                                user.getSurname() + "|" +
+                                user.getAge() + "|" +
+                                user.getPhoneNumber() + "|" +
+                                user.getPasswordHash() + "|" +
+                                user.getClass().getSimpleName()
+                );
+
+                writer.newLine();
+            }
+
+        } catch (IOException e) {
+            System.out.println("Error saving users: " + e.getMessage());
         }
     }
 
@@ -81,7 +106,7 @@ public class UserRepository {
             }
 
         } catch (IOException | NumberFormatException e) {
-            System.out.println("Error reading database: " + e.getMessage());
+            System.out.println("Error reading users: " + e.getMessage());
         }
 
         return users;
@@ -92,6 +117,18 @@ public class UserRepository {
         for (User user : getAllUsers()) {
 
             if (user.getPhoneNumber().equals(phone)) {
+                return user;
+            }
+        }
+
+        return null;
+    }
+
+    public User findById(int id) {
+
+        for (User user : getAllUsers()) {
+
+            if (user.getId() == id) {
                 return user;
             }
         }

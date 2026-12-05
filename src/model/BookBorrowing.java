@@ -56,6 +56,10 @@ public class BookBorrowing {
         this.returnDate = returnDate;
     }
 
+    public void setDueDate(LocalDate dueDate) {
+        this.dueDate = dueDate;
+    }
+
     public void displayInfo() {
 
         System.out.println("\nBorrowing ID: " + id);

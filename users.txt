@@ -1,0 +1,4 @@
+1|Admin|Administrator|30|901234567|bnkBWPJmDLL6cUc2e2AOyg==:FXjaUmLVEf3rBrkcFRJwvkz4GSOIklDqtl2Fij734js=|Librarian
+2|Anvar|Salimov|20|501234567|zWT1Uhm3qGtr301DdTxi5w==:PGOQiAI21Ee/JAy2Fky0LKYs7RT5KcPxhTVqEk8hAEw=|Student
+3|Ali|Valiyev|21|551234567|QHwYIBNG+6zBw7/oI1O1EA==:IPvFC6ZxRVMTHyN+lEYvo5cAVnPfjxqGYrinrW+CBwM=|Student
+4|Sanjar|Ismailov|18|935592299|s9EjgyGQkeaK0EBvWYtoZw==:/JoIUDRht1XUx75QqmHY1tW9NUyt2PNXVYxB0lXx4II=|Student

@@ -1,6 +1,5 @@
 1|Clean Code|Robert C. Martin|Programming|false
 2|Effective Java|Joshua Bloch|Java|false
 3|Head First Java|Kathy Sierra and Bert Bates|Java|false
-4|Python Crash Course|Eric Matthes|Python|true
-5|The Pragmatic Programmer|David Thomas and Andrew Hunt|Software Engineering|true
-6|Clean Code|S I|Java|true
+4|Python Crash Course|Eric Matthes|Python|false
+5|The Pragmatic Programmer|David Thomas and Andrew Hunt|Software Engineering|false

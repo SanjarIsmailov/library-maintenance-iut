@@ -56,5 +56,9 @@ public abstract class User {
         this.age = age;
     }
 
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
+    }
+
     public abstract void displayInfo();
 }
